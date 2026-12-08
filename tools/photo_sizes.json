@@ -1,0 +1,154 @@
+{
+ "hero-gyeongbokgung": {
+  "w": 2526,
+  "h": 1785
+ },
+ "palace-guard-ceremony": {
+  "w": 1920,
+  "h": 1278
+ },
+ "hanbok-group-palace": {
+  "w": 2400,
+  "h": 1800
+ },
+ "hanbok-group-gate": {
+  "w": 2400,
+  "h": 1800
+ },
+ "university-campus": {
+  "w": 2560,
+  "h": 1440
+ },
+ "taekwondo-students": {
+  "w": 2560,
+  "h": 1706
+ },
+ "kpop-dance-class": {
+  "w": 2880,
+  "h": 1744
+ },
+ "temple-stay": {
+  "w": 2000,
+  "h": 1502
+ },
+ "jeju-sea-cave": {
+  "w": 2400,
+  "h": 1600
+ },
+ "cooking-class": {
+  "w": 2430,
+  "h": 3240
+ },
+ "business-conference": {
+  "w": 2400,
+  "h": 1350
+ },
+ "industrial-visit": {
+  "w": 2048,
+  "h": 1288
+ },
+ "seoul-lotte-tower": {
+  "w": 2250,
+  "h": 2241
+ },
+ "spa-wellness": {
+  "w": 2400,
+  "h": 1600
+ },
+ "busan-drone-show": {
+  "w": 2817,
+  "h": 1536
+ },
+ "busan-sky-capsule": {
+  "w": 2560,
+  "h": 1524
+ },
+ "dmz": {
+  "w": 2608,
+  "h": 2232
+ },
+ "local-hanok-village": {
+  "w": 3000,
+  "h": 1874
+ },
+ "local-folk-performance": {
+  "w": 2000,
+  "h": 1333
+ },
+ "hanbok-friends": {
+  "w": 2000,
+  "h": 1595
+ },
+ "cooking-class-noodles": {
+  "w": 2666,
+  "h": 4000
+ },
+ "seniors-tangerine-picking": {
+  "w": 4624,
+  "h": 3472
+ },
+ "group-seniors-bridge": {
+  "w": 1739,
+  "h": 1148
+ },
+ "gyeongju-bulguksa-pond": {
+  "w": 2040,
+  "h": 1148
+ },
+ "busan-blueline-park": {
+  "w": 2400,
+  "h": 1754
+ },
+ "jeju-seongsan": {
+  "w": 2040,
+  "h": 1148
+ },
+ "temple-lantern-tunnel": {
+  "w": 2040,
+  "h": 1148
+ },
+ "folk-fan-dance": {
+  "w": 1699,
+  "h": 1096
+ },
+ "busan-gamcheon": {
+  "w": 2040,
+  "h": 1095
+ },
+ "seoul-starfield-library": {
+  "w": 1898,
+  "h": 1148
+ },
+ "busan-yonggungsa": {
+  "w": 2040,
+  "h": 1148
+ },
+ "jeju-oedolgae": {
+  "w": 2040,
+  "h": 1148
+ },
+ "jeju-thatched-house": {
+  "w": 1783,
+  "h": 1021
+ },
+ "jeju-silver-grass": {
+  "w": 4000,
+  "h": 3000
+ },
+ "temple-pagoda": {
+  "w": 1954,
+  "h": 1099
+ },
+ "gyeongju-bulguksa-courtyard": {
+  "w": 1933,
+  "h": 1059
+ },
+ "mask-dance-busan": {
+  "w": 2048,
+  "h": 1294
+ },
+ "haegeum-player": {
+  "w": 1984,
+  "h": 3200
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "touronda-website",
+  "private": true,
+  "description": "Tour Onda website (static). Node/Playwright is only needed for PDF generation and automated checks.",
+  "scripts": {
+    "build": "python3 tools/build.py && python3 tools/legacy_docs.py",
+    "serve": "python3 tools/serve.py 8000",
+    "pdf": "node tools/make_pdfs.js",
+    "qa": "node tools/qa.js && node tools/form_test.js"
+  },
+  "devDependencies": { "playwright": "^1.48.0" }
+}
