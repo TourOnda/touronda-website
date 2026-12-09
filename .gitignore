@@ -1,0 +1,37 @@
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# Brand cover images (Cover_type / Origin_img, ~60MB) are kept in Google Drive, not in git.
+assets-src/brand-covers/
+*.zip
+
+# Owner's tour photos: only the originals used on the site are kept in git (customer faces, consent given for website use)
+assets-src/owner-photos/*
+!assets-src/owner-photos/17-seniors-tangerine-picking.jpg
+!assets-src/owner-photos/05-group-seniors-stone-bridge.jpg
+!assets-src/owner-photos/02-gyeongju-bulguksa-pond.jpg
+!assets-src/owner-photos/10-busan-blueline-park.jpg
+!assets-src/owner-photos/11-jeju-seongsan-cliff.jpg
+!assets-src/owner-photos/08-temple-lantern-tunnel.jpg
+!assets-src/owner-photos/06-folk-fan-dance.jpg
+!assets-src/owner-photos/20-haegeum-player-pavilion.jpg
+!assets-src/owner-photos/18-senior-mask-dancer-busan.jpg
+!assets-src/owner-photos/03-gyeongju-bulguksa-courtyard.jpg
+!assets-src/owner-photos/07-temple-pagoda-chrysanthemum.jpg
+!assets-src/owner-photos/14-jeju-silver-grass-hallasan.jpg
+!assets-src/owner-photos/13-jeju-thatched-house.jpg
+!assets-src/owner-photos/12-jeju-oedolgae.jpg
+!assets-src/owner-photos/01-busan-haedong-yonggungsa.jpg
+!assets-src/owner-photos/21-seoul-starfield-library.jpg
+!assets-src/owner-photos/09-busan-gamcheon-panorama.jpg
+!assets-src/owner-photos/32-local-folk-performance.jpg
+!assets-src/owner-photos/33-hanbok-friends.jpg
+
+# Made on every build from program-photos/ (tools/owner_photos.py) — not kept in git
+site/assets/img/photos/add-*.webp
+tools/owner_gallery.json
+
+# Internal work documents (owner checklists, reviews, before/after PDFs, screenshots) stay on the developer's machine, not in the public repository
+docs/

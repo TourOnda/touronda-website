@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tour Onda | Korea Visit Coordination</title>
+<meta name="description" content="Tour Onda Korea visit coordination — B2B agency support, land operation and visit design for overseas travel agencies and tour operators.">
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="64x64" href="images/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+<!-- Open Graph (change https://touronda.com to your final domain before deploy) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tour Onda">
+<meta property="og:title" content="Tour Onda | Korea Visit Coordination">
+<meta property="og:description" content="B2B agency support, land operation and visit design for overseas travel agencies and tour operators.">
+<meta property="og:image" content="https://touronda.com/images/og-korea-visit-coordination.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  :root {
+    --navy:#07131F; --deep:#004060; --ocean:#1A4D80; --ocean2:#246A86; --turq:#3BB5C1;
+    --gold:#D5A943; --ivory:#F7F4EF; --ivory2:#EEE8DD; --white:#FFFFFF;
+    --text:#1F2937; --muted:#68717C; --sand:#F5EDDA;
+  }
+  * { box-sizing:border-box; }
+  html, body { margin:0; padding:0; background:#d9d5cc; color:var(--text); font-family:Arial, Helvetica, sans-serif; }
+  body { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  .page { width:297mm; height:210mm; position:relative; overflow:hidden; background:var(--ivory); page-break-after:always; padding:17mm 19mm; }
+  .page.dark { background:radial-gradient(circle at 80% 12%, rgba(59,181,193,.20), transparent 30%), linear-gradient(135deg, #07131F 0%, #08253A 56%, #004060 100%); color:white; }
+  .page.white { background:var(--white); }
+  .header { position:absolute; top:9mm; left:19mm; right:19mm; display:flex; align-items:center; justify-content:space-between; z-index:5; }
+  .header .brand { font-size:7.4pt; letter-spacing:.20em; font-weight:700; color:var(--deep); text-transform:uppercase; }
+  .header .name { font-size:7.2pt; letter-spacing:.14em; color:var(--muted); text-transform:uppercase; }
+  .footer { position:absolute; bottom:8mm; left:19mm; right:19mm; display:flex; justify-content:space-between; align-items:center; z-index:5; }
+  .footer .site { font-size:7.4pt; color:var(--muted); letter-spacing:.05em; }
+  .footer .num { font-size:8.5pt; color:var(--gold); letter-spacing:.12em; font-weight:700; }
+  .logo-cover { width:120mm; height:auto; display:block; margin-bottom:15mm; }
+  .logo-small { width:54mm; height:auto; display:block; }
+  .watermark { position:absolute; right:-22mm; bottom:-44mm; width:126mm; opacity:.055; }
+  .dark .watermark { opacity:.08; }
+  .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.24em; font-size:8.2pt; font-weight:700; margin-bottom:6mm; }
+  .doc-label { color:var(--gold); text-transform:uppercase; letter-spacing:.22em; font-size:8.5pt; font-weight:700; }
+  h1,h2,h3 { font-family:Georgia,'Times New Roman',serif; font-weight:400; margin:0; }
+  h1 { font-size:41pt; letter-spacing:.045em; line-height:.98; }
+  h2 { font-size:30pt; line-height:1.08; color:var(--deep); }
+  h3 { font-size:17.5pt; line-height:1.16; color:var(--deep); }
+  .dark h1,.dark h2,.dark h3 { color:white; }
+  p { font-size:10.2pt; line-height:1.62; color:var(--muted); margin:0; }
+  .dark p { color:rgba(255,255,255,.72); }
+  .small { font-size:8.8pt; line-height:1.52; }
+  .gold-line { width:20mm; height:1.2mm; background:var(--gold); margin:7mm 0 8mm; }
+  .turq-line { width:18mm; height:.8mm; background:var(--turq); margin:4mm 0 5mm; }
+  .chiprow { display:flex; flex-wrap:wrap; gap:3mm; margin-top:7mm; }
+  .chip { border:1px solid rgba(255,255,255,.20); color:rgba(255,255,255,.76); padding:2.2mm 4mm; border-radius:99px; font-size:8.5pt; }
+  .cover { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:22mm 24mm; }
+  .cover .subtitle { margin-top:8mm; max-width:165mm; font-size:13pt; line-height:1.55; color:rgba(255,255,255,.74); }
+  .cover .tagline { position:absolute; bottom:18mm; left:24mm; color:var(--gold); font-family:Georgia,serif; font-style:italic; font-size:14pt; }
+  .cover .version { position:absolute; right:24mm; bottom:18mm; font-size:8pt; color:rgba(255,255,255,.44); letter-spacing:.12em; text-transform:uppercase; }
+  .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:7mm; }
+  .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+  .grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:5mm; }
+  .grid-6 { display:grid; grid-template-columns:repeat(3,1fr); gap:5mm; }
+  .card { background:#fff; border:1px solid var(--ivory2); border-radius:3.5mm; padding:5.5mm; min-height:34mm; position:relative; box-shadow:0 8px 22px rgba(7,19,31,.045); }
+  .card:before { content:''; position:absolute; top:0; left:0; right:0; height:1.0mm; background:linear-gradient(90deg,var(--gold),var(--turq)); border-radius:3.5mm 3.5mm 0 0; }
+  .num { color:var(--gold); font-family:Georgia,serif; font-size:14pt; margin-bottom:2.5mm; }
+  .ctitle { color:var(--deep); font-weight:700; font-size:10.8pt; line-height:1.25; margin-bottom:2.5mm; }
+  .card p { font-size:8.45pt; line-height:1.48; }
+  .trustband { background:var(--deep); border-radius:4mm; padding:5.5mm 7mm; display:grid; grid-template-columns:repeat(4,1fr); gap:7mm; }
+  .trustband .tlabel { color:var(--gold); font-size:7.3pt; letter-spacing:.18em; text-transform:uppercase; font-weight:700; margin-bottom:1.8mm; }
+  .trustband p { color:rgba(255,255,255,.86); font-size:8.3pt; line-height:1.45; }
+  .note-band { background:#F5EDDA; border-radius:4mm; padding:5.2mm 7mm; display:grid; grid-template-columns:42mm 1fr; gap:8mm; align-items:center; }
+  .note-band .nb-title { color:var(--deep); font-family:Georgia,serif; font-size:13pt; }
+  .note-band p { font-size:8.7pt; line-height:1.5; color:#6B5E3F; }
+  .icon-card { background:#fff; border:1px solid var(--ivory2); border-radius:3.5mm; padding:5.2mm; min-height:37mm; box-shadow:0 8px 22px rgba(7,19,31,.045); }
+  .icon { width:10.5mm; height:10.5mm; border-radius:50%; background:#F5EDDA; display:flex; align-items:center; justify-content:center; color:var(--ocean); font-weight:700; font-size:9.5pt; margin-bottom:3mm; }
+  .icon-card .ctitle { font-size:10.3pt; }
+  .icon-card p { font-size:8.25pt; line-height:1.43; }
+  .flow { display:grid; grid-template-columns:repeat(5,1fr); gap:4mm; margin-top:8mm; }
+  .step { background:#fff; border:1px solid var(--ivory2); border-radius:3.5mm; padding:5.5mm 4.6mm; min-height:55mm; position:relative; }
+  .step:not(:last-child):after { content:'→'; position:absolute; right:-4.3mm; top:23mm; color:var(--gold); font-weight:700; font-size:14pt; }
+  .step .snum { color:var(--gold); font-family:Georgia,serif; font-size:15pt; margin-bottom:3mm; }
+  .step .stitle { color:var(--deep); font-weight:700; font-size:9.7pt; margin-bottom:2.4mm; }
+  .step p { font-size:7.65pt; line-height:1.44; }
+  .two-col { display:grid; grid-template-columns:1fr 1fr; gap:10mm; align-items:start; }
+  .split-photo { display:grid; grid-template-columns:48% 52%; gap:9mm; align-items:start; }
+  .photo-frame { position:relative; border-radius:4mm; overflow:hidden; min-height:46mm; box-shadow:0 12px 30px rgba(7,19,31,.13); background:linear-gradient(135deg,var(--deep),var(--turq)); }
+  .photo-frame img { width:100%; height:100%; object-fit:cover; display:block; }
+  .photo-frame:after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.48)); }
+  .pcap { position:absolute; left:5mm; bottom:4mm; color:white; font-size:7.4pt; letter-spacing:.16em; text-transform:uppercase; font-weight:700; z-index:2; text-shadow:0 1px 6px rgba(0,0,0,.5); }
+  .photo-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:4mm; margin-top:6mm; }
+  .photo-strip.abs { position:absolute; left:19mm; right:19mm; bottom:17mm; margin-top:0; }
+  .photo-strip .photo-frame { min-height:33mm; }
+  .reply-band { position:absolute; left:19mm; right:19mm; bottom:18mm; }
+  .listbox { background:#fff; border:1px solid var(--ivory2); border-radius:3.5mm; padding:6mm; }
+  .listbox h3 { font-size:15pt; margin-bottom:4mm; }
+  ul.clean { margin:0; padding:0; list-style:none; }
+  ul.clean li { font-size:8.8pt; color:var(--muted); line-height:1.45; margin-bottom:2.2mm; padding-left:4.8mm; position:relative; }
+  ul.clean li:before { content:''; position:absolute; left:0; top:1.7mm; width:2.2mm; height:2.2mm; border-radius:50%; background:var(--gold); }
+  .quote-card { background:#fff; border:1px solid #E9DEC6; border-radius:3.2mm; padding:3.2mm 4mm; margin-bottom:2.5mm; color:var(--deep); font-size:8.8pt; line-height:1.45; font-family:Georgia,serif; font-style:italic; box-shadow:0 6px 16px rgba(7,19,31,.035); }
+  .contact-wrap { display:grid; grid-template-columns:1.05fr .95fr; gap:14mm; align-items:center; height:100%; }
+  .contact-card { background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14); border-radius:4mm; padding:10mm; }
+  .contact-row { display:grid; grid-template-columns:28mm 1fr; gap:8mm; border-bottom:1px solid rgba(255,255,255,.10); padding:4mm 0; }
+  .contact-row:last-child { border-bottom:0; }
+  .contact-row .label { color:var(--gold); font-size:7.3pt; text-transform:uppercase; letter-spacing:.16em; }
+  .contact-row .value { color:white; font-size:9.8pt; }
+  .tight .card { min-height:31mm; padding:5.1mm; }
+  .tight .card p { font-size:8.2pt; }
+
+
+/* ============================================================
+   TOUR ONDA WEB VIEWER — screen-only website presentation layer
+   Keeps the original A4 landscape brochure intact for printing,
+   while presenting it as a centered, polished website on screen.
+   ============================================================ */
+@media screen {
+  html { scroll-behavior:smooth; }
+  body {
+    min-width:0;
+    padding-top:84px;
+    background:#E9E6DF;
+    overflow-x:hidden;
+  }
+  .brochure-site-header {
+    position:fixed;
+    top:0; left:0; right:0;
+    height:64px;
+    z-index:9999;
+    display:flex;
+    align-items:center;
+    gap:22px;
+    padding:0 34px;
+    background:rgba(7,19,31,.97);
+    border-bottom:1px solid rgba(255,255,255,.10);
+    box-shadow:0 8px 24px rgba(7,19,31,.18);
+    backdrop-filter:blur(10px);
+  }
+  .brochure-home-link {
+    min-width:190px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#fff;
+    text-decoration:none;
+  }
+  .brochure-home-mark {
+    width:34px;
+    height:34px;
+    border:1px solid rgba(213,169,67,.65);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#D5A943;
+    font-family:Georgia,'Times New Roman',serif;
+    font-size:16px;
+    line-height:1;
+    flex:0 0 auto;
+  }
+  .brochure-home-copy { display:flex; flex-direction:column; line-height:1.05; }
+  .brochure-home-copy strong {
+    font-size:12px;
+    letter-spacing:.18em;
+    font-weight:700;
+  }
+  .brochure-home-copy span {
+    margin-top:5px;
+    font-size:8px;
+    color:rgba(255,255,255,.45);
+    letter-spacing:.13em;
+    text-transform:uppercase;
+  }
+  .brochure-nav {
+    flex:1;
+    min-width:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    white-space:nowrap;
+  }
+  .brochure-nav::-webkit-scrollbar { display:none; }
+  .brochure-nav a {
+    display:inline-flex;
+    align-items:center;
+    height:34px;
+    padding:0 11px;
+    border-radius:4px;
+    color:rgba(255,255,255,.62);
+    text-decoration:none;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+    transition:background .18s,color .18s;
+  }
+  .brochure-nav a:hover,
+  .brochure-nav a.is-current {
+    color:#fff;
+    background:rgba(255,255,255,.08);
+  }
+  .brochure-nav a.is-current { box-shadow:inset 0 -2px 0 #D5A943; }
+  .brochure-contact-link {
+    flex:0 0 auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-width:112px;
+    height:36px;
+    padding:0 16px;
+    border-radius:4px;
+    background:#D5A943;
+    color:#fff;
+    text-decoration:none;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:.10em;
+    text-transform:uppercase;
+  }
+  .brochure-contact-link:hover { background:#BE9234; }
+  .document-stage-shell {
+    width:100%;
+    position:relative;
+    overflow:hidden;
+    padding-bottom:36px;
+  }
+  .document-stage {
+    width:1122.52px;
+    margin:0;
+    position:relative;
+    left:0;
+    transform-origin:top left;
+    will-change:transform;
+  }
+  .document-stage .page {
+    margin:0 auto 26px;
+    box-shadow:0 15px 42px rgba(7,19,31,.16);
+  }
+  .document-stage .page:last-child { margin-bottom:0; }
+  .brochure-view-note {
+    width:min(1122px,calc(100% - 32px));
+    margin:0 auto 14px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    color:#68717C;
+    font-size:11px;
+    line-height:1.4;
+  }
+  .brochure-view-note a {
+    color:#004060;
+    text-decoration:none;
+    font-weight:700;
+  }
+  @media (max-width:980px) {
+    body { padding-top:72px; }
+    .brochure-site-header { height:56px; padding:0 18px; gap:12px; }
+    .brochure-home-link { min-width:auto; }
+    .brochure-home-copy span { display:none; }
+    .brochure-home-copy strong { font-size:11px; }
+    .brochure-nav { justify-content:flex-start; }
+    .brochure-nav a { padding:0 8px; font-size:9px; }
+    .brochure-contact-link { min-width:auto; padding:0 12px; }
+    .brochure-view-note { font-size:10px; }
+  }
+  .brochure-mobile-tip { display:none; }
+  @media (max-width:720px) {
+    .brochure-mobile-tip {
+      display:block;
+      width:100%;
+      margin-top:6px;
+      padding:9px 12px;
+      background:rgba(213,169,67,.14);
+      border:1px solid rgba(213,169,67,.4);
+      border-radius:4px;
+      color:#5a4a1e;
+      font-size:11px;
+      line-height:1.5;
+    }
+    .brochure-mobile-tip a { color:#004060; font-weight:700; }
+    .brochure-site-header { padding:0 14px; }
+    .brochure-home-mark { width:30px; height:30px; }
+    .brochure-nav { display:none; }
+    .brochure-home-link { flex:1; }
+    .brochure-contact-link { height:34px; }
+    .brochure-view-note { align-items:flex-start; flex-direction:column; gap:4px; }
+  }
+}
+@media print {
+  .brochure-site-header,
+  .brochure-view-note { display:none !important; }
+  body { padding-top:0 !important; background:#fff !important; }
+  .document-stage-shell,
+  .document-stage { width:auto !important; height:auto !important; overflow:visible !important; transform:none !important; margin:0 !important; left:0 !important; position:static !important; }
+  .document-stage .page { margin:0 !important; box-shadow:none !important; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- ===== TOUR ONDA COMMON WEB HEADER (screen only) ===== -->
+<header class="brochure-site-header">
+  <a class="brochure-home-link" href="index.html">
+    <span class="brochure-home-mark">O</span>
+    <span class="brochure-home-copy">
+      <strong>TOUR ONDA</strong>
+      <span>South Korea Inbound DMC</span>
+    </span>
+  </a>
+  <nav class="brochure-nav" aria-label="Brochure navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="company-profile.html" data-page="company-profile.html">Company</a>
+    <a href="fit-travel-solution.html" data-page="fit-travel-solution.html">FIT</a>
+    <a href="group-tour-operations.html" data-page="group-tour-operations.html">Group</a>
+    <a href="korea-visit-coordination.html" data-page="korea-visit-coordination.html">Agency</a>
+    <a href="programs-collection.html" data-page="programs-collection.html">Programs</a>
+  </nav>
+  <a class="brochure-contact-link" href="index.html?inquiry=b2b#contact">Contact</a>
+</header>
+
+
+<section class="page dark cover">
+  <img class="logo-cover" src="images/tour-onda-logo.png" alt="Tour Onda">
+  <div class="doc-label">South Korea Inbound DMC</div>
+  <div class="gold-line"></div>
+  <h1>KOREA VISIT<br>COORDINATION</h1>
+  <p class="subtitle">Korea-side support for schools, universities, companies, institutions and overseas partners.</p>
+  <div class="chiprow">
+    <div class="chip">Educational Visits</div>
+    <div class="chip">Professional Delegations</div>
+    <div class="chip">Industry Inspection</div>
+    <div class="chip">Korea Land Operation</div>
+  </div>
+  <img class="watermark" src="images/img-4c4fe8d8c5.png" alt="">
+  <div class="tagline">Memories on the Waves</div>
+  <div class="version">Tour Onda / Visit Support</div>
+</section>
+
+<section class="page tight">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">WHO WE SUPPORT</div></div>
+  <img loading="lazy" decoding="async" class="watermark" src="images/img-4c4fe8d8c5.png" alt="">
+  <div style="margin-top:12mm;">
+    <div class="eyebrow">WHO WE SUPPORT</div>
+    <h2>One Korea-side coordinator for purpose-driven visits.</h2>
+    <div style="height:6mm"></div>
+    <div class="trustband">
+      <div><div class="tlabel">Licensed</div><p>Registered general travel agency, Republic of Korea.</p></div>
+      <div><div class="tlabel">Insured</div><p>Travel guarantee insurance in place.</p></div>
+      <div><div class="tlabel">Experienced</div><p>Built on 5 years of group operation experience at a major Korean inbound travel company.</p></div>
+      <div><div class="tlabel">Languages</div><p>English & Spanish partner desk.</p></div>
+    </div>
+    <div style="height:6mm"></div>
+    <div class="grid-6">
+      <div class="card"><div class="num">01</div><div class="ctitle">Middle Schools</div><p>Age-appropriate Korea programs with culture, safety, simple movement, meals and clear daily structure.</p></div>
+      <div class="card"><div class="num">02</div><div class="ctitle">High Schools</div><p>Educational travel, school exchange, K-culture classes, campus visits and youth-friendly logistics.</p></div>
+      <div class="card"><div class="num">03</div><div class="ctitle">Universities & Colleges</div><p>Academic visits, professor talks, student meetings, field learning and Korea study programs.</p></div>
+      <div class="card"><div class="num">04</div><div class="ctitle">Companies & Professional Teams</div><p>Business inspection, company visits, market research, incentive programs and executive delegations.</p></div>
+      <div class="card"><div class="num">05</div><div class="ctitle">Associations & Institutions</div><p>Professional associations, public institutions, cultural organizations and special-purpose delegations.</p></div>
+      <div class="card"><div class="num">06</div><div class="ctitle">Travel Agencies & Partners</div><p>Overseas partners who need Korea land operation, quotation, program design and local support.</p></div>
+    </div>
+    <div style="height:5.5mm"></div>
+    <div class="note-band"><div class="nb-title">Not a travel company?</div><p>That is fine. If your school, university, company or institution is organizing its own visit to Korea, Tour Onda handles the travel side so you can focus on the purpose of the visit.</p></div>
+  </div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">02</div></div>
+</section>
+
+<section class="page white">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">WHAT WE ORGANIZE</div></div>
+  <div style="margin-top:13mm;">
+    <div class="eyebrow">WHAT WE HELP ORGANIZE</div>
+    <h2>We build the visit around your purpose.</h2>
+    <div class="gold-line"></div>
+    <p style="max-width:150mm;">Instead of starting from a fixed tour menu, Tour Onda first checks why the group is coming to Korea, then shapes the program, route and local operation around that purpose.</p>
+    <div style="height:8mm"></div>
+    <div class="grid-3">
+      <div class="icon-card"><div class="icon">A</div><div class="ctitle">Academic Exchange</div><p>University visits, professor talks, student meetings, campus tours and academic sessions.</p></div>
+      <div class="icon-card"><div class="icon">I</div><div class="ctitle">Industry Inspection</div><p>Company visits, professional briefings, retail trends, smart city, beauty, medical and wellness sectors.</p></div>
+      <div class="icon-card"><div class="icon">E</div><div class="ctitle">Educational Programs</div><p>Korean language class, K-culture session, cooking class, school exchange and youth-friendly activities.</p></div>
+      <div class="icon-card"><div class="icon">D</div><div class="ctitle">Corporate Delegations</div><p>Business agenda support, executive movement, meeting coordination and interpretation needs.</p></div>
+      <div class="icon-card"><div class="icon">C</div><div class="ctitle">Cultural Context</div><p>Palaces, markets, neighborhoods, food, tradition and modern Korea added with clear purpose.</p></div>
+      <div class="icon-card"><div class="icon">L</div><div class="ctitle">Land Operation</div><p>Hotels, vehicles, guides, meals, tickets, transfers and on-site communication handled locally.</p></div>
+    </div>
+  </div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">03</div></div>
+</section>
+
+<section class="page">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">VISIT DESIGN FRAMEWORK</div></div>
+  <img loading="lazy" decoding="async" class="watermark" src="images/img-4c4fe8d8c5.png" alt="">
+  <div style="margin-top:13mm;">
+    <div class="eyebrow">VISIT DESIGN FRAMEWORK</div>
+    <h2>From visit purpose to practical operation.</h2>
+    <div class="gold-line"></div>
+    <p style="max-width:155mm;">A successful Korea visit needs more than sightseeing. We connect the group objective with realistic routes, hosts, venues, transport and daily field control.</p>
+    <div class="flow">
+      <div class="step"><div class="snum">01</div><div class="stitle">Purpose</div><p>We clarify the reason for the visit: academic, business, cultural, institutional or mixed.</p></div>
+      <div class="step"><div class="snum">02</div><div class="stitle">Participants</div><p>We review group size, age, profile, language, mobility and professional background.</p></div>
+      <div class="step"><div class="snum">03</div><div class="stitle">Program Design</div><p>We propose suitable visits, activities, routes, hotels and daily structure.</p></div>
+      <div class="step"><div class="snum">04</div><div class="stitle">Local Coordination</div><p>We contact local suppliers, institutions, venues and program partners where applicable.</p></div>
+      <div class="step"><div class="snum">05</div><div class="stitle">Operation</div><p>Tour Onda handles movement, timing, guide communication and on-site support in Korea.</p></div>
+    </div>
+    <div style="height:8mm"></div>
+    <div class="note-band" style="grid-template-columns:48mm 1fr;"><div class="nb-title">Important note</div><p>Institutional visits, professor meetings, school exchanges, company visits and special access programs are subject to availability and final host confirmation.</p></div>
+  </div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">04</div></div>
+</section>
+
+<section class="page white">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">EDUCATIONAL VISIT SUPPORT</div></div>
+  <div style="margin-top:12mm;" class="split-photo">
+    <div>
+      <div class="eyebrow">EDUCATIONAL VISIT SUPPORT</div>
+      <h2>Academic and school visits with travel logistics handled properly.</h2>
+      <div class="gold-line"></div>
+      <p>For middle schools, high schools and universities, we design Korea visits that balance learning, safety, movement and cultural experience.</p>
+      <div style="height:7mm"></div>
+      <div class="photo-frame" style="height:60mm;"><img loading="lazy" decoding="async" src="images/img-20c11153f1.jpg" alt="Student group"><div class="pcap">Education + Culture</div></div>
+    </div>
+    <div class="grid-2" style="gap:5mm;">
+      <div class="icon-card"><div class="icon">U</div><div class="ctitle">University Visit</div><p>Campus tour, admissions-style briefing or academic introduction where available.</p></div>
+      <div class="icon-card"><div class="icon">P</div><div class="ctitle">Professor Talk</div><p>Topic-based lecture or discussion session, subject to faculty availability.</p></div>
+      <div class="icon-card"><div class="icon">S</div><div class="ctitle">Student Meeting</div><p>Exchange-style meeting, buddy session or youth interaction program when possible.</p></div>
+      <div class="icon-card"><div class="icon">K</div><div class="ctitle">Korean Language Session</div><p>Introductory Korean language or culture class for student groups.</p></div>
+      <div class="icon-card"><div class="icon">M</div><div class="ctitle">Middle / High School Program</div><p>School exchange, class visit or youth-friendly activity arranged case by case.</p></div>
+      <div class="icon-card"><div class="icon">C</div><div class="ctitle">Education + Culture Day</div><p>Academic morning session combined with Korean food, markets, palaces or K-culture.</p></div>
+    </div>
+  </div>
+  <div style="position:absolute; left:19mm; right:19mm; bottom:18mm;" class="note-band"><div class="nb-title">Designed by profile</div><p>Educational content is adjusted by age, field of study, visit purpose, safety needs, schedule and host availability.</p></div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">05</div></div>
+</section>
+
+<section class="page">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">PROFESSIONAL VISIT SUPPORT</div></div>
+  <div style="margin-top:12mm;" class="split-photo">
+    <div>
+      <div class="eyebrow">PROFESSIONAL / INDUSTRY VISIT SUPPORT</div>
+      <h2>Professional visits beyond standard sightseeing.</h2>
+      <div class="gold-line"></div>
+      <p>For companies, associations and institutions, Tour Onda can build a Korea program around business goals, field learning and practical local coordination.</p>
+      <div style="height:6mm"></div>
+      <div class="photo-frame" style="height:39mm;"><img loading="lazy" decoding="async" src="images/img-3deaa116b1.jpg" alt="Modern Korea"><div class="pcap">Modern Korea & Industry</div></div>
+      <div style="height:4mm"></div>
+      <div class="photo-frame" style="height:39mm;"><img loading="lazy" decoding="async" src="images/img-0876806ae0.jpg" alt="Wellness"><div class="pcap">Wellness & Lifestyle Sector</div></div>
+    </div>
+    <div class="grid-2" style="gap:5mm;">
+      <div class="icon-card"><div class="icon">C</div><div class="ctitle">Company Visit</div><p>Corporate introduction, office visit, showroom visit or business meeting where available.</p></div>
+      <div class="icon-card"><div class="icon">I</div><div class="ctitle">Industrial Inspection</div><p>Manufacturing, logistics, infrastructure, retail, beauty, medical, wellness or smart city themes.</p></div>
+      <div class="icon-card"><div class="icon">R</div><div class="ctitle">Market Research Route</div><p>Retail trend, consumer behavior, local neighborhood, brand and lifestyle observation.</p></div>
+      <div class="icon-card"><div class="icon">P</div><div class="ctitle">Public / Institutional Visit</div><p>Government-related, civic, cultural or public-sector visit support where appropriate.</p></div>
+      <div class="icon-card"><div class="icon">E</div><div class="ctitle">Executive Movement</div><p>Comfortable vehicle, guide, interpreter coordination and schedule control for senior participants.</p></div>
+      <div class="icon-card"><div class="icon">B</div><div class="ctitle">Business + Culture Program</div><p>Professional agenda combined with Korean dining, wellness, culture or city experience.</p></div>
+    </div>
+  </div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">06</div></div>
+</section>
+
+<section class="page white">
+  <div class="header"><div class="brand">TOUR ONDA</div><div class="name">START A REQUEST</div></div>
+  <div style="margin-top:13mm;">
+    <div class="eyebrow">START A REQUEST</div>
+    <h2>Send us the purpose. We will shape the Korea visit.</h2>
+    <div class="gold-line"></div>
+    <p style="max-width:145mm;">You do not need a finished itinerary. Share the visit purpose, rough dates and participant profile, and Tour Onda will prepare a practical program direction.</p>
+    <div style="height:8mm"></div>
+    <div class="two-col">
+      <div class="listbox"><h3>What Tour Onda can prepare</h3><ul class="clean">
+        <li>Program proposal</li><li>Itemized quotation</li><li>Daily itinerary</li><li>Visit candidate list</li><li>Hotel and transport plan</li><li>Meal and experience options</li><li>Operation notes</li><li>Confirmation documents</li>
+      </ul></div>
+      <div class="listbox"><h3>What we need from you</h3><ul class="clean">
+        <li>Expected travel dates</li><li>Number of participants</li><li>Organization type</li><li>Purpose of the visit</li><li>Preferred city or region</li><li>Required visit theme</li><li>Hotel level or budget range</li><li>Language needs and special requirements</li>
+      </ul></div>
+    </div>
+    <div style="height:4mm"></div>
+    <div class="grid-4" style="gap:3mm;">
+      <div class="quote-card">"Our high school wants a Korea culture and school exchange program."</div>
+      <div class="quote-card">"Our university wants to visit Korean campuses and meet students."</div>
+      <div class="quote-card">"Our company is planning a beauty and wellness industry inspection."</div>
+      <div class="quote-card">"We need a Korea program combining business visits and cultural experiences."</div>
+    </div>
+    <div style="height:5mm"></div>
+    <div class="note-band reply-band" style="grid-template-columns:46mm 1fr;"><div class="nb-title">Our reply</div><p>Tour Onda will review your request and reply by email or WhatsApp, usually within 24 hours on business days.</p></div>
+  </div>
+  <div class="footer"><div class="site">www.touronda.com | South Korea Inbound DMC</div><div class="num">07</div></div>
+</section>
+
+<section class="page dark">
+  <div class="contact-wrap">
+    <div>
+      <img loading="lazy" decoding="async" class="logo-small" src="images/tour-onda-logo.png" alt="Tour Onda">
+      <div style="height:18mm"></div>
+      <div class="doc-label">Korea Visit Coordination</div>
+      <div class="gold-line"></div>
+      <h2 style="font-size:34pt;">Let's build your Korea visit around the purpose.</h2>
+      <div style="height:8mm"></div>
+      <p style="max-width:130mm;">Tell us why your group is coming to Korea. Tour Onda will help shape the program, quotation and local operation.</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-row"><div class="label">Company</div><div class="value">Tour Onda</div></div>
+      <div class="contact-row"><div class="label">Role</div><div class="value">South Korea Inbound DMC</div></div>
+      <div class="contact-row"><div class="label">Founder / Rep.</div><div class="value">Carlos R. Lee / Seung-ho Lee</div></div>
+      <div class="contact-row"><div class="label">Email</div><div class="value">founder@touronda.com</div></div>
+      <div class="contact-row"><div class="label">Website</div><div class="value">www.touronda.com</div></div>
+      <div class="contact-row"><div class="label">WhatsApp</div><div class="value">+82-10-8720-9510</div></div>
+      <div style="height:5mm"></div>
+      <div style="color:var(--gold); font-family:Georgia,serif; font-style:italic; font-size:13pt;">Memories on the Waves</div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+(function(){
+  function initBrochureViewer(){
+    var pages = Array.prototype.slice.call(document.querySelectorAll('body > section.page'));
+    if(!pages.length || document.querySelector('.document-stage')) return;
+
+    var shell = document.createElement('div');
+    shell.className = 'document-stage-shell';
+    var note = document.createElement('div');
+    note.className = 'brochure-view-note';
+    note.innerHTML = '<span>A4 landscape brochure \u2014 press Ctrl/Cmd + P to print or save as PDF.</span><a href="index.html">\u2190 Back to Homepage</a><span class="brochure-mobile-tip">\ud83d\udcf1 Viewing on mobile? This is a desktop document \u2014 for the best experience, visit our <a href="index.html">homepage</a>.</span>';
+    var stage = document.createElement('main');
+    stage.className = 'document-stage';
+    shell.appendChild(stage);
+    pages[0].parentNode.insertBefore(note, pages[0]);
+    pages[0].parentNode.insertBefore(shell, pages[0]);
+    pages.forEach(function(page){ stage.appendChild(page); });
+
+    var current = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.brochure-nav a[data-page]').forEach(function(link){
+      if(link.getAttribute('data-page') === current) link.classList.add('is-current');
+    });
+
+    function fitDocument(){
+      if(window.matchMedia && window.matchMedia('print').matches) return;
+      stage.style.transform = 'none';
+      stage.style.left = '0px';
+      shell.style.height = 'auto';
+      var naturalWidth = 1122.52;
+      var available = Math.max(300, shell.clientWidth - 32);
+      var scale = Math.min(1, available / naturalWidth);
+      var scaledWidth = naturalWidth * scale;
+      stage.style.left = Math.max(0, (shell.clientWidth - scaledWidth) / 2) + 'px';
+      stage.style.transform = 'scale(' + scale + ')';
+      shell.style.height = Math.ceil(stage.scrollHeight * scale + 36) + 'px';
+    }
+
+    var resizeTimer;
+    window.addEventListener('resize', function(){
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(fitDocument, 80);
+    });
+    window.addEventListener('beforeprint', function(){
+      document.querySelectorAll('img[loading="lazy"]').forEach(function(img){ img.loading='eager'; });
+      stage.style.transform='none';
+      stage.style.left='0px';
+      shell.style.height='auto';
+    });
+    window.addEventListener('afterprint', fitDocument);
+    if(document.fonts && document.fonts.ready){ document.fonts.ready.then(fitDocument); }
+    setTimeout(fitDocument, 0);
+    setTimeout(fitDocument, 250);
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initBrochureViewer);
+  else initBrochureViewer();
+})();
+</script>
+
+</body>
+</html>

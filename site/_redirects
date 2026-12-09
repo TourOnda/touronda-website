@@ -1,0 +1,52 @@
+# Cloudflare Pages redirects (old or guessed URLs -> new pages)
+/en          /                    301
+/en/*        /:splat              301
+/contact     /#contact            301
+
+# Menu parent paths have no page of their own -> first page in that menu
+/private-tour       /private-tour/tailor-made-tour/   302
+/private-tour/      /private-tour/tailor-made-tour/   302
+/b2b                /b2b/group-tour/                  302
+/b2b/               /b2b/group-tour/                  302
+/es/tour-privado    /es/tour-privado/tour-a-medida/   302
+/es/tour-privado/   /es/tour-privado/tour-a-medida/   302
+/es/b2b             /es/b2b/tour-de-grupo/            302
+/es/b2b/            /es/b2b/tour-de-grupo/            302
+
+# Old site menu names typed directly (HOME / FIT / GROUP / AGENCY / Services) -> new pages
+/home               /                                 301
+/services           /#services                        301
+/fit                /private-tour/tailor-made-tour/   301
+/group              /b2b/group-tour/                  301
+/agency             /b2b/group-tour/                  301
+
+# Silver Tour and Family Tour pages were merged into Tailor-Made Tour (owner feedback 2026-11-30)
+/private-tour/silver-tour/          /private-tour/tailor-made-tour/          301
+/private-tour/silver-tour           /private-tour/tailor-made-tour/          301
+/private-tour/family-tour/          /private-tour/tailor-made-tour/          301
+/private-tour/family-tour           /private-tour/tailor-made-tour/          301
+/es/tour-privado/tour-senior/       /es/tour-privado/tour-a-medida/          301
+/es/tour-privado/tour-senior        /es/tour-privado/tour-a-medida/          301
+/es/tour-privado/tour-familiar/     /es/tour-privado/tour-a-medida/          301
+/es/tour-privado/tour-familiar      /es/tour-privado/tour-a-medida/          301
+
+# Brochures removed at the owner's request (2026-12-01) -> matching pages
+/resources                          /                                        301
+/resources/                         /                                        301
+/es/recursos                        /es/                                     301
+/es/recursos/                       /es/                                     301
+/company-profile                    /about/                                  301
+/company-profile.html               /about/                                  301
+/fit-travel-solution                /private-tour/tailor-made-tour/          301
+/fit-travel-solution.html           /private-tour/tailor-made-tour/          301
+/group-tour-operations              /b2b/group-tour/                         301
+/group-tour-operations.html         /b2b/group-tour/                         301
+/korea-visit-coordination           /b2b/group-tour/                         301
+/korea-visit-coordination.html      /b2b/group-tour/                         301
+/programs-collection                /programs/                               301
+/programs-collection.html           /programs/                               301
+/files/tour-onda-company-profile.pdf           /about/                          301
+/files/tour-onda-fit-travel-solution.pdf       /private-tour/tailor-made-tour/  301
+/files/tour-onda-group-tour-operations.pdf     /b2b/group-tour/                 301
+/files/tour-onda-korea-visit-coordination.pdf  /b2b/group-tour/                 301
+/files/tour-onda-programs-collection.pdf       /programs/                       301
